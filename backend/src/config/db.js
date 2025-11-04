@@ -1,6 +1,7 @@
 const mongoose = require("mongoose");
 
-async function connect(uri = process.env.MONGO_URI || 'mongodb://localhost:27017/insightsdb'){
+async function connect(uri = process.env.MONGO_URI){
+    console.log("MONGO_URI:", process.env.MONGO_URI);
     try {
         await mongoose.connect(uri , {useNewUrlParser: true, useUnifiedTopology: true});
         console.log("database is connected")
