@@ -1,5 +1,5 @@
 const express = require('express');
-const Record = require('../models/');
+const Record = require('../models/record');
 const router = express.Router();
 
 // Build filter object from query parameters
